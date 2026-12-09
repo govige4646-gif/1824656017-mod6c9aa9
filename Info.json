@@ -1,0 +1,13 @@
+{
+  "Dependencies": null,"Name":"解除技能互斥",
+"DisplayName":"解除技能互斥",
+"GameVersion":0.95307,
+"Version":1.1,
+"Desc":"[作者]\r\n    tefeink\r\n[简介]\r\n修复了不能使用的BUG(尴尬= =)\n解除功法技能互相排斥的限制，功法所有技能都可以一起学习，不管是水精三形，还是玉清五法都可以同时学习，并且不再排斥。",
+"Author":"TEFEINK",
+"UIPackage":null,
+"ID":"1824656017",
+"Flag":-1052467983,
+"Tags":["Usability"],
+"IncreasedDesc":"",
+"IsInsideCreat":false}
